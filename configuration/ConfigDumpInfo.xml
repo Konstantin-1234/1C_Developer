@@ -29,7 +29,7 @@
 			<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ.Attribute.ПодключениеКБазе_Пароль" id="f0f82ce8-c197-4ff0-b26b-45bc44720d9e"/>
 		</Metadata>
 		<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ.Form.Форма" id="c4278dab-fe8e-4b1f-8474-f0d90cf23253" configVersion="fd76060d80bc858989c0fe287415d660f96e39aa"/>
-		<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ.Form.Форма.Form" id="c4278dab-fe8e-4b1f-8474-f0d90cf23253.0" configVersion="fc549f9b823daf1fa557c25f7d4a3c279dc75f67"/>
+		<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ.Form.Форма.Form" id="c4278dab-fe8e-4b1f-8474-f0d90cf23253.0" configVersion="5c8ab5616aaff0272efa563034cf3b7403b3b51f"/>
 		<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ_СтарыйВариант" id="c6c1d70b-a703-495f-9bb4-3ba3f67ee01c" configVersion="0ff196651c3bf991a2442ecf07dc0bdfb4e4c81d">
 			<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ_СтарыйВариант.Attribute.ПрефиксОбъектовМетаданных" id="07313d25-674a-42fc-b69e-e79d7dbf9ea4"/>
 			<Metadata name="DataProcessor._ПубликацияКонфигурацииДляИИ_СтарыйВариант.Attribute.ПодключениеКБазе_Адрес" id="379c5412-b79e-4fe5-bc51-b21e5e2445ce"/>
